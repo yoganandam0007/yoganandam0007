@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Yoganandam R V 👋
 
-<!--
-**yoganandam0007/yoganandam0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **2nd-Year Computer Science & Engineering (CSE) Student**  
+💻 Building full-stack & AI projects while practicing **Python & DSA** on HackerRank and LeetCode.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack
+- **Languages:** Python, TypeScript, C#, SQL, HTML/CSS
+- **Frameworks & Tools:** FastAPI, React, Vite, Tailwind CSS, Supabase, Docker, Unity, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Featured Projects
+- [**Vision**](https://github.com/yoganandam0007/Vision) — Autonomous AI software debugging & multi-AI orchestration platform (Python, FastAPI, React, Docker)
+- [**Qrixo**](https://github.com/yoganandam0007/Qrixo) — QR code generator & customization studio (TypeScript, React, Vite, Tailwind, Supabase)
+- [**restaurant-management**](https://github.com/yoganandam0007/restaurant-management) — Full-stack restaurant management web app (Python, SQL, HTML/CSS, tests)
+- [**Beyond-Fate**](https://github.com/yoganandam0007/Beyond-Fate) — Game project built in Unity with C#
+
+#### 🎯 Current Focus
+- Solving 1–2 DSA problems daily in Python
+- Preparing for 3rd-year Software Engineering internships
